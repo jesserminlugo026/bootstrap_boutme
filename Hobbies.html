@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <title>ARCHER | Hobbies</title>
+
+    <style>
+      /* MAJESTIC FONT SETTINGS */
+      body {
+        font-family: 'Playfair Display', serif;
+        color: #333;
+      }
+
+      /* Navbar Styling */
+      .nav-link {
+        font-size: 1.5rem; /* Matches Home page */
+        font-weight: bold;
+        color: #333 !important;
+      }
+      .dropdown-item {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+      }
+
+      /* Hobbies Section Styling */
+      .hobby-title {
+        font-size: 1.75rem;
+        font-weight: bold;
+        margin-top: 15px;
+        margin-bottom: 5px;
+      }
+      .hobby-img {
+        width: 100%;
+        height: 300px; 
+        object-fit: cover; 
+        border-radius: 4px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s; 
+      }
+      .hobby-img:hover {
+        transform: scale(1.03); 
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light mb-5">
+      <div class="container"> 
+        
+        <a class="navbar-brand" href="index.html">
+            <img src="https://static.wikia.nocookie.net/typemoon/images/6/62/Commandspell.jpg/revision/latest/scale-to-width-down/800?cb=20100729211421" width="50" height="50" alt="My Icon" style="border-radius: 50%;">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      About Me
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <a class="dropdown-item active" href="Hobbies.html">Hobbies</a>
+                      <a class="dropdown-item" href="Shows.html">Shows</a>
+                      <a class="dropdown-item" href="Music.html">Music</a>
+                      <a class="dropdown-item" href="Films.html">Films</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <div class="container">
+      
+      <div class="row mb-5">
+        <div class="col-12 text-center">
+            <h1 style="font-size: 3rem;">My Hobbies</h1>
+            <hr style="width: 80px; border-top: 3px solid #333;">
+        </div>
+      </div>
+
+      <div class="row text-center">
+        
+        <div class="col-md-4 mb-5">
+          <img src="https://images6.alphacoders.com/137/thumb-1920-1371030.png" class="hobby-img" alt="Gaming">
+          <div class="hobby-title">Gaming</div>
+        </div>
+
+        <div class="col-md-4 mb-5">
+          <img src="https://images5.alphacoders.com/770/thumb-1920-770466.jpg" class="hobby-img" alt="Anime">
+          <div class="hobby-title">Anime</div>
+        </div>
+
+        <div class="col-md-4 mb-5">
+          <img src="https://images6.alphacoders.com/398/thumb-1920-398594.jpg" class="hobby-img" alt="Road Trip">
+          <div class="hobby-title">Roadtrip</div>
+        </div>
+
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
